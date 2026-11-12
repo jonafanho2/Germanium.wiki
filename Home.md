@@ -35,6 +35,7 @@ Before installing Germanium, make sure you have the following installed for your
 * **Mod Loader:** Fabric Loader `0.16.0+` or NeoForge `21.1+`
 * **Required Dependencies:**
   * [Sodium](https://modrinth.com) (`0.6.0+`)
+  * [Embeddium](https://modrinth.com) (`0.3.27+`)
   * [Fabric API](https://modrinth.com) *(Fabric only)*
 * **Optional Dependencies:**
   * [Mod Menu](https://modrinth.com) *(Recommended on Fabric for easy config access)*
