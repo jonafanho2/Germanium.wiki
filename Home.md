@@ -134,5 +134,5 @@ Want to compile Germanium yourself or contribute? Follow these steps:
 
 ## 🤝 Contributing & Support
 
-* **Found a bug?** Open an issue on our [GitHub Issue Tracker](https://github.com) and include your `latest.log` or crash report.
+* **Found a bug?** Open an issue on our [GitHub Issue Tracker](https://github.com/jonafanho2/Germanium/issues) and include your `latest.log` or crash report.
 * **Have a feature idea?** Submit a Pull Request or start a discussion in the repository!
