@@ -37,7 +37,7 @@ Before installing Germanium, make sure you have the following installed for your
   * [Sodium](https://modrinth.com) (`0.5.2+`)
   * [Embeddium](https://modrinth.com) (`0.3.27+`)
   * [Fabric API](https://modrinth.com) *(Fabric only)*
-  * [Indium(Until 0.5.9)](https://modrinth.com) *(Fabric only)*
+  * [Indium(until Sodium 0.5.9)](https://modrinth.com) *(Fabric only)*
 
 * **Optional Dependencies:**
   * [Mod Menu](https://modrinth.com) *(Recommended on Fabric for easy config access)*
@@ -93,7 +93,7 @@ Germanium is built to work seamlessly alongside the standard Sodium performance 
 
 ### ⚠️ Known Conflicts
 * **OptiFine / OptiFabric:** Incompatible (not supported by Sodium).
-* *Add any other known incompatibilities here.*
+* **Traben Mods:** Incompatible (It has modern syntax!)
 
 ---
 
